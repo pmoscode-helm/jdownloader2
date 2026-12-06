@@ -34,3 +34,4 @@ Taskfile.yaml
 .env
 .github
 .helmignore
+.claude/
