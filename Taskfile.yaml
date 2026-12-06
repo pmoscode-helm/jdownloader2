@@ -66,7 +66,10 @@ tasks:
       - helm-docs
 
   changelog:
-    desc: Generate Changelog
+    desc: Generate Changelog (unreleased commits are listed under the chart version from Chart.yaml)
+    vars:
+      CHART_VERSION:
+        sh: awk '/^version:/ {print $2}' Chart.yaml
     cmds:
       - rm -f CHANGELOG.md
-      - git-changelog -o CHANGELOG.md -c conventional -t keepachangelog .
+      - git-changelog -o CHANGELOG.md -c conventional -t keepachangelog -B {{.CHART_NAME}}-{{.CHART_VERSION}} .
