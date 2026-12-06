@@ -73,3 +73,4 @@ tasks:
     cmds:
       - rm -f CHANGELOG.md
       - git-changelog -o CHANGELOG.md -c conventional -t keepachangelog -B {{.CHART_NAME}}-{{.CHART_VERSION}} .
+      - python3 -I scripts/fix-changelog.py CHANGELOG.md
