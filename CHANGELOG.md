@@ -6,6 +6,14 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
 <!-- insertion marker -->
+## [jdownloader2-1.14.0](https://github.com/pmoscode-helm/jdownloader2/releases/tag/jdownloader2-1.14.0) - 2027-01-01
+
+<small>[Compare with jdownloader2-1.13.0](https://github.com/pmoscode-helm/jdownloader2/compare/jdownloader2-1.13.0...jdownloader2-1.14.0)</small>
+
+### Features
+
+- update version to 1.14.0 and bump appVersion to v26.12.2 ([e0673c9](https://github.com/pmoscode-helm/jdownloader2/commit/e0673c970e96d902130daad1ece108b55ed9070d) by Peter Motzko).
+
 ## [jdownloader2-1.13.0](https://github.com/pmoscode-helm/jdownloader2/releases/tag/jdownloader2-1.13.0) - 2026-12-06
 
 <small>[Compare with jdownloader2-1.12.0](https://github.com/pmoscode-helm/jdownloader2/compare/jdownloader2-1.12.0...jdownloader2-1.13.0)</small>
