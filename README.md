@@ -78,7 +78,7 @@ If the web file manager is enabled, you will find it here:
 
 ## Maintainers
 
-| Name | Email | Url |
+| Name | Email | URL |
 | ---- | ------ | --- |
 | pmoscode | <info@pmoscode.de> | <https://pmoscode.de> |
 
